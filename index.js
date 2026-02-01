@@ -5,6 +5,7 @@ const app = express();
 const routes = require("./routes/routes");
 
 app.use(express.json());
+app.use(express.static('public'));
 app.use(routes);
 
 const PORT = process.env.PORT || 3000;
